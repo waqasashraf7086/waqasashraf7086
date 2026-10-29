@@ -17,7 +17,7 @@ Custom shopify themes, shopify store redesigns, smooth migrations & multichannel
 
 ## About
 
-Shopify & Shopify Plus Developer with **5+ years** of experience building high-converting, fast-loading stores. I turn slow, underperforming storefronts into clean, scalable, custom-coded experiences — combining design, performance, and SEO so a store both ranks and sells.
+Shopify & Shopify Plus Developer with **6+ years** of experience building high-converting, fast-loading stores. I turn slow, underperforming storefronts into clean, scalable, custom-coded experiences — combining design, performance, and SEO so a store both ranks and sells.
 
 ## What I Do
 
@@ -34,13 +34,17 @@ Shopify & Shopify Plus Developer with **5+ years** of experience building high-c
 
 Recent Shopify stores I've built and customized — each involving custom Liquid development, app integrations, and performance work:
 
-- **[313 Custom](https://313custom.com/)** — Custom sports apparel store with a build-your-own jersey customizer
-- **[HEYSHAPE](https://getheyshape.com/)** — High-converting shapewear & activewear brand
-- **[G&B Pro](https://gandbpro.com/)** — Professional barber tools & mobile barber stations
-- **[NUSHE](https://nushe.co/)** — Cooling weighted blanket brand
-- **[Mod Office](https://shopmodoffice.com/)** — Premium office furniture & privacy pods
+- **[CodeMD](https://www.codemdhealth.com/)** — Physician-owned supplements & wellness brand with subscriptions
 - **[Leissing](https://www.leissing.eu/)** — German workwear store with custom logo-service functionality
-- **[ELM Motos](https://elm-motos.com/)** — Motorcycle parts store, multi-language (FR)
+- **[Lovely Aurora](https://lovely-aurora.de/en)** — German jewelry & engagement ring store, bilingual (DE/EN)
+- **[Waymaker Pecans](https://waymakerpecans.com/)** — Farm-direct Georgia pecans, corporate gift boxes & apparel
+- **[Giesswein](https://www.giesswein.com/)** — Austrian merino wool footwear brand with multi-region storefronts
+- **[The Vacuum District](https://vacuumdistrict.ca/)** — Calgary vacuum sales, parts & repair services, plus home fragrance
+- **[The Home Peck](https://homepeck.com/)** — Dubai home décor & furniture store with Tabby/Tamara BNPL
+- **[Laboo Studio](https://laboostudio.com/)** — UK art print shop with 3,000+ made-to-order prints
+- **[Super Cheap Fabrics](https://supercheapfabrics.com.au/)** — Australian fabric store serving AU & NZ, with wholesale
+- **[MACHETE](https://shopmachete.com/)** — Hair accessories, jewelry & smartwatch bands in Italian acetate
+- **[Ambury](https://ambury.co/)** — Designer-inspired eau de parfum brand (US)
 
 ## Certifications
 
