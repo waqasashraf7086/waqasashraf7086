@@ -51,6 +51,6 @@ Recent Shopify stores I've built and customized — each involving custom Liquid
 ## Connect
 
 <p>
-  <a href="https://www.linkedin.com/in/waqas-ashraf-301898249/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/iwaqasashraf/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.upwork.com/freelancers/~0118940b1b7ea8007b"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=flat-square&logo=upwork&logoColor=white" /></a>
 </p>
