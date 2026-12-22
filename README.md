@@ -1,5 +1,5 @@
 # Waqas Ashraf
-
+ 
 **Shopify Developer · Shopify Plus · CRO & Performance Optimization**
 
 Custom shopify themes, shopify store redesigns, smooth migrations & multichannel setup — Amazon, eBay, Etsy & TikTok integration with Shopify.
